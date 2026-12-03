@@ -1,0 +1,36 @@
+<div id="profile-toolbar" hidden>
+  <span id="profile-label"></span>
+  <button type="button" id="profile-share" aria-label="分享"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3m-4 4 4-4 4 4M6 11H4v9a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-9h-2"/></svg>分享</button>
+  <button type="button" id="profile-help" aria-label="提示"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.2 9.2a2.9 2.9 0 1 1 4.2 2.6c-1 .6-1.4 1.1-1.4 2.2m0 2.8v.2"/></svg>提示</button>
+  <button type="button" id="profile-exit" aria-label="退出"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 4H5v16h6m4-12 4 4-4 4m-6-4h10"/></svg><span>退出</span></button>
+</div>
+<p id="profile-status" role="status" hidden></p>
+<dialog id="profile-share-dialog" class="profile-dialog" aria-labelledby="profile-share-title">
+  <h2 id="profile-share-title">分享</h2>
+  <p id="profile-share-explain"></p>
+  <button type="button" id="profile-share-website">分享本网站</button>
+  <button type="button" id="profile-share-mine" class="profile-primary">分享我的圣诞树</button>
+  <div id="profile-share-result" hidden>
+    <label for="profile-share-url">分享链接</label>
+    <input id="profile-share-url" type="url" readonly>
+    <button type="button" id="profile-copy">复制链接</button>
+  </div>
+  <p id="profile-share-status" role="status"></p>
+  <form method="dialog"><button>关闭</button></form>
+</dialog>
+<dialog id="profile-help-dialog" class="profile-dialog" aria-labelledby="profile-help-title">
+  <h2 id="profile-help-title">提示</h2>
+  <p id="profile-help-mode"></p>
+  <div id="profile-help-items"></div>
+  <form method="dialog"><button>关闭</button></form>
+</dialog>
+<dialog id="profile-photo-dialog" class="profile-dialog" aria-labelledby="profile-photo-title">
+  <h2 id="profile-photo-title">照片</h2>
+  <button type="button" id="profile-photo-delete" aria-label="删除这张照片" title="删除这张照片">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+  </button>
+  <img id="profile-photo-image" alt="打开的照片">
+  <p id="profile-photo-error" role="status" hidden></p>
+  <form method="dialog"><button>关闭</button></form>
+</dialog>
+<script type="application/json" id="mochi-profile">__MOCHI_PROFILE__</script>
